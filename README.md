@@ -36,7 +36,7 @@ A simple and interactive calculator built using HTML, CSS, and JavaScript.
 **Hassan Advani**
 
 - GitHub: https://github.com/Hassan123advani
-- LinkedIn: https://www.linkedin.com/in/hassan-saqib-a20560437
+- LinkedIn: https://www.linkedin.com/in/hassan-saqib-advani-a20560437
 - Portfolio: https://hassanadvani-portfolio.vercel.app
 
 ---
