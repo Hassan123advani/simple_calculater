@@ -1,51 +1,77 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Calculator</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simple Calculator: fast, clean online calculator</title>
+  <meta name="description" content="A clean, responsive online calculator for everyday arithmetic: brackets, percentages, live answer preview and full keyboard support.">
+  <meta name="theme-color" content="#3b6cf6">
+  <meta name="author" content="Hassan Advani">
+  <link rel="canonical" href="https://simplecalculater.vercel.app/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://simplecalculater.vercel.app/">
+  <meta property="og:title" content="Simple Calculator">
+  <meta property="og:description" content="Clean, responsive calculator with brackets, percentages and keyboard support.">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%233b6cf6'/%3E%3Cpath d='M20 32h24M32 20v24' stroke='%23fff' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "Simple Calculator",
+      "url": "https://simplecalculater.vercel.app/",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "offers": { "@type": "Offer", "price": "0" },
+      "author": { "@type": "Person", "name": "Hassan Advani", "url": "https://github.com/Hassan123advani" }
+    }
+  </script>
 </head>
 <body>
-    <div class="calculator">
-        <div class="inner">
-            <input type="text" placeholder="0" readonly>
-        </div>
+  <main class="page">
+    <h1 class="visually-hidden">Simple Calculator</h1>
 
-        <table>
-            <tr>
-                <td><button class="clear">AC</button></td>
-                <td><button class="op">()</button></td>
-                <td><button class="op">%</button></td>
-                <td><button class="op">/</button></td>
-            </tr>
-            <tr>
-                <td><button>7</button></td>
-                <td><button>8</button></td>
-                <td><button>9</button></td>
-                <td><button class="op">*</button></td>
-            </tr>
-            <tr>
-                <td><button>4</button></td>
-                <td><button>5</button></td>
-                <td><button>6</button></td>
-                <td><button class="op">-</button></td>
-            </tr>
-            <tr>
-                <td><button>1</button></td>
-                <td><button>2</button></td>
-                <td><button>3</button></td>
-                <td><button class="op">+</button></td>
-            </tr>
-            <tr>
-                <td><button>0</button></td>
-                <td><button>.</button></td>
-                <td><button class="clear">CLEAR</button></td>
-                <td><button class="equal">=</button></td>
-            </tr>
-        </table>
-    </div>
+    <section class="calculator" aria-label="Calculator">
+      <div class="display">
+        <p class="expression" id="expression"></p>
+        <output class="result" id="result" aria-live="polite" aria-atomic="true">0</output>
+      </div>
 
-    <script src="script.js"></script>
+      <div class="keys">
+        <button type="button" class="key clear" data-action="clear" aria-label="All clear">AC</button>
+        <button type="button" class="key op" data-action="bracket" aria-label="Bracket">( )</button>
+        <button type="button" class="key op" data-value="%" aria-label="Percent">%</button>
+        <button type="button" class="key op" data-value="/" aria-label="Divide">÷</button>
+
+        <button type="button" class="key" data-value="7">7</button>
+        <button type="button" class="key" data-value="8">8</button>
+        <button type="button" class="key" data-value="9">9</button>
+        <button type="button" class="key op" data-value="*" aria-label="Multiply">×</button>
+
+        <button type="button" class="key" data-value="4">4</button>
+        <button type="button" class="key" data-value="5">5</button>
+        <button type="button" class="key" data-value="6">6</button>
+        <button type="button" class="key op" data-value="-" aria-label="Minus">−</button>
+
+        <button type="button" class="key" data-value="1">1</button>
+        <button type="button" class="key" data-value="2">2</button>
+        <button type="button" class="key" data-value="3">3</button>
+        <button type="button" class="key op" data-value="+" aria-label="Plus">+</button>
+
+        <button type="button" class="key" data-value="0">0</button>
+        <button type="button" class="key" data-value="." aria-label="Decimal point">.</button>
+        <button type="button" class="key clear" data-action="delete" aria-label="Delete last character">DEL</button>
+        <button type="button" class="key equal" data-action="equals" aria-label="Equals">=</button>
+      </div>
+    </section>
+
+    <p class="hint">Tip: use your keyboard. Enter for =, Backspace to delete, Esc to clear.</p>
+  </main>
+
+  <script src="script.js" defer></script>
 </body>
 </html>

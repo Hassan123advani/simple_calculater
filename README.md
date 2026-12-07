@@ -4,12 +4,13 @@ A simple and interactive calculator built using HTML, CSS, and JavaScript.
 
 ## ✨ Features
 
-- ➕ Addition
-- ➖ Subtraction
-- ✖️ Multiplication
-- ➗ Division
-- 🔄 Clear and reset functionality
-- 🎨 Simple and user-friendly design
+- ➕ ➖ ✖️ ➗ Addition, subtraction, multiplication and division
+- ( ) Brackets and % percentages, e.g. `(2+3)%` or `200×5%`
+- 👀 Live answer preview while you type
+- ⌨️ Full keyboard support: digits, `+ - * / % ( )`, Enter for =, Backspace to delete, Esc to clear
+- 🛡️ Safe evaluation: a small built-in parser, no `eval()`
+- ⚠️ Friendly messages such as "Can't divide by zero" instead of a bare error
+- 📱 Responsive from 320px phones up, with large touch targets and accessible labels
 
 ## 🛠️ Technologies Used
 
